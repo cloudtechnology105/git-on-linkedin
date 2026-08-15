@@ -1,1 +1,1 @@
-this is the file going to pushed from local to remote server
+this is the file going to pushed from local to remote server and also updated the remote server name from origin to base
